@@ -1,0 +1,396 @@
+<header>
+  <!-- Logo PT KING GROUP TRANS INDONESIA -->
+  </h1>
+</header><html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta src="kg.png"
+  <title></title>
+  <style>
+    /* ---------- Reset & base ---------- */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{font-family:Inter,system-ui,Arial,sans-serif;color:#fff;line-height:1.4}/* ---------- Animated blue & black background ---------- */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;
+  background:linear-gradient(180deg,#020209 0%,#041028 20%,#0b3a69 50%,#022139 100%);
+  overflow:hidden;
+}
+/* subtle moving gradient overlay */
+.bg-anim{position:fixed;inset:0;z-index:-1;opacity:0.35;background:radial-gradient(ellipse at 10% 10%, rgba(2,98,255,0.15), transparent 10%), radial-gradient(ellipse at 90% 90%, rgba(0,0,0,0.25), transparent 20%);animation:float 15s linear infinite}
+@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-30px)}100%{transform:translateY(0)}}
+
+/* ---------- Layout ---------- */
+.container{max-width:1100px;margin:32px auto;padding:22px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));box-shadow:0 6px 30px rgba(0,0,0,0.5)}
+header{display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:12px}
+
+<header>
+ 
+</header>
+h1{font-size:20px}
+nav{margin-left:auto}
+nav button{background:transparent;border:1px solid rgba(255,255,255,0.12);color:#fff;padding:8px 12px;border-radius:8px;margin-left:8px;cursor:pointer}
+
+/* ---------- Sections ---------- */
+section{margin-top:20px;padding:18px;background:transparent;border-radius:10px}
+.card{padding:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:8px}
+
+/* ----------  Misi ---------- */
+.{display:flex;gap:18px;flex-wrap:wrap}
+. .box{flex:1;min-width:260px}
+
+/* ---------- Gallery ---------- */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.gallery-grid img{width:100%;height:140px;object-fit:cover;border-radius:8px;border:3px solid rgba(255,255,255,0.04)}
+
+/* ---------- Simple carousel for promo ---------- */
+.promo-carousel{position:relative;overflow:hidden;border-radius:8px}
+.promo-track{display:flex;transition:transform .5s ease}
+.promo-item{min-width:100%;padding:24px;text-align:center}
+.promo-controls{position:absolute;top:50%;left:12px;right:12px;display:flex;justify-content:space-between;transform:translateY(-50%)}
+.promo-controls button{background:rgba(0,0,0,0.4);border:0;color:#fff;padding:8px 10px;border-radius:6px;cursor:pointer}
+
+/* ---------- Booking form multi-step ---------- */
+.steps{display:flex;gap:10px;margin-bottom:12px}
+.step-bubble{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:8px;font-size:13px}
+.step-bubble.active{background:linear-gradient(90deg,#1e90ff,#004e9e)}
+
+form .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+label{font-size:13px;display:block;margin-bottom:6px}
+input[type=text],input[type=tel],input[type=date],select{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:#fff;min-width:180px}
+.btn{padding:10px 14px;border-radius:8px;background:linear-gradient(90deg,#0ea5e9,#0369a1);border:0;color:#fff;cursor:pointer}
+.btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.08)}
+
+/* ---------- Seat layout ---------- */\    
+.seats{display:flex;gap:16px;align-items:flex-start}
+.seat-map{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px}
+.seat{width:48px;height:48px;border-radius:6px;border:1px solid rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;margin:6px;cursor:pointer}
+.seat.selected{background:linear-gradient(90deg,#1e90ff,#004e9e)}
+.seat.taken{background:#333;color:#999;cursor:not-allowed}
+.seat-grid{display:flex;flex-wrap:wrap;width:260px}
+
+/* ---------- Admin & Driver panels ---------- */
+.panel{display:none}
+.panel.active{display:block}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid rgba(255,255,255,0.04);text-align:left}
+.badge{padding:6px 8px;border-radius:8px;font-size:12px}
+.badge.paid{background:linear-gradient(90deg,#06b6d4,#0891b2);color:#012}
+.badge.unpaid{background:rgba(255,255,255,0.06)}
+
+/* responsive */
+@media(max-width:760px){.seats{flex-direction:column}.seat-grid{width:100%}}
+
+  </style>
+</head>
+<body>
+  <div class="bg-anim"></div>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <!-- Simple vector logo -->
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#00b4ff"/>
+              <stop offset="1" stop-color="#004e9e"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="10" fill="#041028"/>
+          <path d="M10 44 L20 20 L34 44 L46 18 L54 44" stroke="url(#g)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h1>PT KING GROUP TRANS INDONESIA</h1>
+          <div style="font-size:12px;opacity:0.8">Professional Travel & Shuttle Service</div>
+        </div>
+      </div>
+  
+        </nav>
+    </header><section id="" class="card">
+  <h2> Visi & Misi</h2>
+  <div class="">
+    <div class="box">
+      <h3></h3>
+      <p>Menyediakan layanan transportasi antar-kota yang aman, nyaman, tepat waktu, dan terjangkau di seluruh rute operasional kami.</p>
+    </div>
+    <div class="box">
+      <h3>Misi</h3>
+      <ul>
+        <li>Meningkatkan kualitas pelayanan dengan armada terawat dan sopir profesional.</li>
+        <li>Menyediakan pemesanan mudah melalui website dan layanan pelanggan responsif.</li>
+        <li>Menciptakan pengalaman perjalanan yang nyaman dan aman bagi setiap penumpang.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="armada" class="card">
+  <h2>Galleri Promo</h2>
+  <div class="gallery-grid" id="fleetGallery">
+    <!-- Placeholder images (user can replace) -->
+    <img src="jbd.jpg" alt="Innova Reborn">
+    <img src="pja.jpg" alt="Hiace Premio">
+    <img src="jyj.jpg" alt="Armada 3">
+    <img src="pkp.jpeg" alt="Armada 4">
+  </div>
+</section>
+
+  <h2>Formulir Pemesanan </h
+  
+  
+  <form id="bookingForm">
+    <!-- step 1 -->
+    <div class="step panel active" data-step="1">
+      <div class="row">
+        <div>
+          <label>Nama Lengkap</label>
+          <input type="text" id="nama" required>
+        </div>
+        <div>
+          <label>Nomor HP</label>
+          <input type="tel" id="hp" required>
+        </div>
+        <div>
+          <label>Tanggal Keberangkatan</label>
+          <input type="date" id="tgl" required>
+        </div>
+        <div>
+          <label>Kota Asal</label>
+          <select id="asal" required></select>
+        </div>
+        <div>
+          <label>Kota Tujuan</label>
+          <select id="tujuan" required></select>
+        </div>
+        <div>
+          <label>Jumlah Orang</label>
+          <input type="number" id="jml" min="1" value="1" required>
+        </div>
+        <div>
+          <label>Tarif (otomatis)</label>
+          <input type="text" id="tarif" readonly>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px">
+        <button type="button" class="btn" onclick="nextStep()">Lanjut ke Step 2</button>
+        <button type="button" class="btn secondary" onclick="resetForm()">Reset</button>
+      </div>
+    </div>
+
+    <!-- step 2 -->
+    <div class="step panel" data-step="2">
+      <h4>Pilih Armada</h4>
+      <div style="display:flex;gap:14px;align-items:center">
+        <label><input type="radio" name="armada" value="innova" checked> Innova Reborn (7 Seat)</label>
+        <label><input type="radio" name="armada" value="hiace"> Hiace Premio (10 Seat)</label>
+      </div>
+      <div style="margin-top:12px" class="seats">
+        <div class="seat-map card">
+          <div><strong>Denah Kursi (klik untuk pilih)</strong></div>
+          <div class="seat-grid" id="seatGrid"></div>
+        </div>
+        <div style="flex:1">
+          <p>Terpilih: <span id="selectedSeats">-</span></p>
+          <p>Catatan: Klik kursi untuk memilih. Kursi yang sudah dipilih akan berubah warna.</p>
+          <div style="margin-top:14px">
+            <button type="button" class="btn" onclick="prevStep()">Kembali</button>
+            <button type="button" class="btn" onclick="nextStep()">Lanjut ke Step 3</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- step 3 -->
+    <div class="step panel" data-step="3">
+      <h4>Pilih Metode Pembayaran</h4>
+      <div style="display:flex;gap:12px;align-items:center">
+        <label><input type="radio" name="pay" value="cod" checked> Cash On Driver</label>
+        <label style="display:flex;gap:8px;align-items:center"><input type="radio" name="pay" value="dana"> E-Wallet (DANA) <img src="https://via.placeholder.com/60x24?text=DANA" style="height:20px;margin-left:6px"></label>
+      </div>
+      <div style="margin-top:12px">
+        <button type="button" class="btn" onclick="prevStep()">Kembali</button>
+        <button type="button" class="btn" onclick="nextStep()">Lanjut ke Konfirmasi</button>
+      </div>
+    </div>
+
+    <!-- step 4 -->
+    <div class="step panel" data-step="4">
+      <h4>Konfirmasi Pemesanan</h4>
+      <div id="confirmation"></div>
+      <div style="margin-top:12px">
+        <button type="button" class="btn" onclick="prevStep()">Kembali</button>
+        <button type="button" class="btn" onclick="submitBooking()">Kirim Pesanan</button>
+      </div>
+    </div>
+
+    <!-- step 5 -->
+    <div class="step panel" data-step="5">
+      <h4>Berhasil!</h4>
+      <p>Terima kasih. Pemesanan Anda telah tersimpan. Anda dapat kembali ke halaman awal atau melihat status di panel Admin/Driver.</p>
+      <div style="display:flex;gap:10px">
+        <button type="button" class="btn" onclick="goHome()">Kembali ke Awal</button>
+        <button type="button" class="btn secondary" onclick="viewAdmin()">Lihat Admin</button>
+      </div>
+    </div>
+  </form>
+</section>
+
+<!-- Admin panel -->
+<section id="admin" class="card panel">
+  <h2>Admin Access</h2>
+  <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px">
+    <label>Password Admin: <input type="password" id="adminPass"></label>
+    <button class="btn" onclick="adminLogin()">Login</button>
+    <button class="btn secondary" onclick="exportBookings()">Export JSON</button>
+  </div>
+  <div id="adminContent" style="display:none">
+    <table>
+      <thead><tr><th>No</th><th>Nama</th><th>Tanggal</th><th>Rute</th><th>Jumlah x Harga</th><th>No HP</th><th>Status</th><th>Aksi</th></tr></thead>
+      <tbody id="adminTable"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- Driver panel -->
+<section id="driver" class="card panel">
+  <h2>Driver Access</h2>
+  <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px">
+    <label>Driver Code: <input type="text" id="driverCode"></label>
+    <button class="btn" onclick="driverLogin()">Login</button>
+  </div>
+  <div id="driverContent" style="display:none">
+    <table>
+      <thead><tr><th>Nama</th><th>No HP</th><th>Rute</th><th>Detail</th></tr></thead>
+      <tbody id="driverTable"></tbody>
+    </table>
+  </div>
+</section>
+
+<footer style="margin-top:18px;text-align:center;opacity:0.9">&copy; PT KING GROUP TRANS INDONESIA</footer>
+
+  </div>  <script>
+    /* ---------- Data: routes & prices ---------- */
+    const prices = {
+      'PEKANBARU|JAMBI':250000,'PEKANBARU|PALEMBANG':430000,'PEKANBARU|BANDAR LAMPUNG':680000,'PEKANBARU|JAKARTA':1100000,'PEKANBARU|BANDUNG':1200000,'PEKANBARU|BOGOR':1300000,'PEKANBARU|SEMARANG':1450000,'PEKANBARU|YOGYAKARTA':1600000,'PEKANBARU|SURABAYA':1800000,'PEKANBARU|DENPASAR BALI':2000000,
+      'JAMBI|PALEMBANG':180000,'JAMBI|LUBUKLINGGAU':250000,'JAMBI|BANDAR LAMPUNG':430000,'JAMBI|JAKARTA':800000,'JAMBI|BANDUNG':900000,'JAMBI|BOGOR':950000,'JAMBI|SEMARANG':1100000,'JAMBI|YOGYAKARTA':1200000,'JAMBI|SURABAYA':1400000,'JAMBI|DENPASAR BALI':1600000,
+      'PALEMBANG|JAMBI':180000,'PALEMBANG|PEKANBARU':430000,'PALEMBANG|LUBUKLINGGAU':180000,'PALEMBANG|BENGKULU':300000,'PALEMBANG|BANDAR LAMPUNG':300000,'PALEMBANG|JAKARTA':600000,'PALEMBANG|BANDUNG':700000,'PALEMBANG|BOGOR':700000,'PALEMBANG|SEMARANG':800000,'PALEMBANG|YOGYAKARTA':1000000,'PALEMBANG|SURABAYA':1200000,'PALEMBANG|DENPASAR BALI':1400000,
+      'BANDAR LAMPUNG|LUBUKLINGGAU':350000,'BANDAR LAMPUNG|JAKARTA':350000,'BANDAR LAMPUNG|BANDUNG':500000,'BANDAR LAMPUNG|BOGOR':550000,'BANDAR LAMPUNG|SEMARANG':700000,'BANDAR LAMPUNG|YOGYAKARTA':800000,'BANDAR LAMPUNG|SURABAYA':1000000,'BANDAR LAMPUNG|DENPASAR BALI':1200000,
+      'JAKARTA|BANDUNG':250000,'JAKARTA|BOGOR':300000,'JAKARTA|CIREBON':250000,'JAKARTA|BREBES':250000,'JAKARTA|SEMARANG':350000,'JAKARTA|YOGYAKARTA':450000,'JAKARTA|SURABAYA':600000,'JAKARTA|DENPASAR BALI':800000,
+      'BANDUNG|JAKARTA':250000,'BANDUNG|BOGOR':200000,'BANDUNG|SEMARANG':350000,'BANDUNG|YOGYAKARTA':450000,'BANDUNG|SURABAYA':600000,'BANDUNG|DENPASAR BALI':750000
+    };
+
+    // Build list of unique cities from prices
+    const cities = new Set();
+    Object.keys(prices).forEach(k=>{const [a,b]=k.split('|');cities.add(a);cities.add(b)});
+    const cityList = Array.from(cities).sort();
+
+    const asal = document.getElementById('asal');
+    const tujuan = document.getElementById('tujuan');
+    cityList.forEach(c=>{asal.insertAdjacentHTML('beforeend',`<option value="${c}">${c}</option>`);tujuan.insertAdjacentHTML('beforeend',`<option value="${c}">${c}</option>`)});
+
+    // calculate fare
+    function calcFare(){
+      const a=asal.value,t=tujuan.value,jml=Number(document.getElementById('jml').value||1);
+      if(!a||!t||a===t){document.getElementById('tarif').value='-';return}
+      const key = `${a}|${t}`;
+      const key2 = `${t}|${a}`;
+      const price = prices[key] ?? prices[key2];
+      if(!price){document.getElementById('tarif').value='(rute tidak tersedia)';return}
+      document.getElementById('tarif').value = `Rp ${formatNumber(price)} x ${jml} = Rp ${formatNumber(price*jml)}`;
+    }
+    asal.onchange=calcFare;tujuan.onchange=calcFare;document.getElementById('jml').oninput=calcFare;
+
+    function formatNumber(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,",")}
+
+    /* ---------- Multi step logic ---------- */
+    let currentStep=1;
+    function showStep(n){
+      document.querySelectorAll('.panel[data-step]').forEach(el=>el.classList.remove('active'));
+      document.querySelectorAll('.step-bubble').forEach((b,idx)=>{b.classList.toggle('active', idx+1===n)});
+      const p = document.querySelector(`.panel[data-step='${n}']`);
+      if(p) p.classList.add('active');
+      currentStep=n;
+      if(n===2) renderSeats();
+      if(n===4) renderConfirmation();
+    }
+    function nextStep(){ if(currentStep<5) showStep(currentStep+1); }
+    function prevStep(){ if(currentStep>1) showStep(currentStep-1); }
+
+    function resetForm(){document.getElementById('bookingForm').reset();document.getElementById('tarif').value='';selectedSeatIds=[];renderSeats();showStep(1)}
+
+    /* ---------- Seat layouts ---------- */
+    const seatLayouts = {
+      'innova':{cols:3, seats:[1,2,3,4,5,6,7], labels:['1A','1B','1C','2A','2B','2C','3A']},
+      'hiace':{cols:4, seats:[1,2,3,4,5,6,7,8,9,10], labels:['1A','1B','1C','1D','2A','2B','2C','2D','3A','3B']}
+    };
+    let selectedSeatIds = [];
+
+    function renderSeats(){
+      const vehicle = document.querySelector('input[name="armada"]:checked').value;
+      const layout = seatLayouts[vehicle];
+      const grid = document.getElementById('seatGrid');grid.innerHTML='';
+      layout.labels.forEach((lab,idx)=>{
+        const div = document.createElement('div');div.className='seat';div.textContent=lab;div.dataset.seat=lab;
+        div.onclick = ()=>{if(div.classList.contains('taken')) return; if(selectedSeatIds.includes(lab)){selectedSeatIds=selectedSeatIds.filter(s=>s!==lab);div.classList.remove('selected')}else{selectedSeatIds.push(lab);div.classList.add('selected')} updateSelectedSeats()}
+        grid.appendChild(div);
+      });
+      updateSelectedSeats();
+    }
+    function updateSelectedSeats(){document.getElementById('selectedSeats').textContent = selectedSeatIds.length? selectedSeatIds.join(', '): '-'}
+    document.querySelectorAll('input[name="armada"]').forEach(el=>el.onchange=renderSeats);
+
+    /* ---------- Confirmation & storage ---------- */
+    function renderConfirmation(){
+      const nama=document.getElementById('nama').value;const hp=document.getElementById('hp').value;const tgl=document.getElementById('tgl').value;const a=asal.value;const t=tujuan.value;const jml=document.getElementById('jml').value;const tarif=document.getElementById('tarif').value;const armada=document.querySelector('input[name="armada"]:checked').value;const pay=document.querySelector('input[name="pay"]:checked').value;
+      const html=`<p><strong>Nama:</strong> ${nama}</p><p><strong>HP:</strong> ${hp}</p><p><strong>Tanggal:</strong> ${tgl}</p><p><strong>Rute:</strong> ${a} - ${t}</p><p><strong>Jumlah:</strong> ${jml}</p><p><strong>Tarif:</strong> ${tarif}</p><p><strong>Armada:</strong> ${armada}</p><p><strong>Kursi:</strong> ${selectedSeatIds.join(', ')||'-'}</p><p><strong>Pembayaran:</strong> ${pay}</p>`;
+      document.getElementById('confirmation').innerHTML=html;
+    }
+
+    function submitBooking(){
+      const booking = {
+        id:Date.now(),nama:document.getElementById('nama').value,hp:document.getElementById('hp').value,tgl:document.getElementById('tgl').value,asal:asal.value,tujuan:tujuan.value,jml:document.getElementById('jml').value,tarif:document.getElementById('tarif').value,armada:document.querySelector('input[name="armada"]:checked').value,seats:selectedSeatIds,pay:document.querySelector('input[name="pay"]:checked').value,status:'Belum Bayar'
+      };
+      const bookings = JSON.parse(localStorage.getItem('bookings')||'[]');bookings.push(booking);localStorage.setItem('bookings',JSON.stringify(bookings));
+      // clear selection
+      selectedSeatIds=[];document.getElementById('bookingForm').reset();document.getElementById('tarif').value='';showStep(5);refreshAdminTable();
+    }
+
+    /* ---------- Admin features ---------- */
+    function adminLogin(){
+      const pass=document.getElementById('adminPass').value; if(pass==='adminkey'){document.getElementById('adminContent').style.display='block';alert('Admin login berhasil')}else{alert('Password salah (gunakan: adminkey)')}
+      refreshAdminTable();
+    }
+    function refreshAdminTable(){
+      const bookings = JSON.parse(localStorage.getItem('bookings')||'[]');
+      const tbody = document.getElementById('adminTable');tbody.innerHTML='';bookings.forEach((b,i)=>{
+        const tr=document.createElement('tr');
+        tr.innerHTML=`<td>${i+1}</td><td>${b.nama}</td><td>${b.tgl}</td><td>${b.asal} - ${b.tujuan}</td><td>${b.jml} x ${b.tarif}</td><td>${b.hp}</td><td><span class="badge ${b.status==='Lunas'?'paid':'unpaid'}">${b.status}</span></td><td><button onclick="markPaid(${b.id})">Tandai Lunas</button> <button onclick="sendToDriver(${b.id})">Kirim ke Driver</button></td>`;
+        tbody.appendChild(tr);
+      });
+    }
+    function markPaid(id){const bookings = JSON.parse(localStorage.getItem('bookings')||'[]');const idx=bookings.findIndex(b=>b.id===id);if(idx>-1){bookings[idx].status='Lunas';localStorage.setItem('bookings',JSON.stringify(bookings));refreshAdminTable();alert('Diperbarui: Lunas')}}
+    function exportBookings(){const data = localStorage.getItem('bookings')||'[]';const blob=new Blob([data],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='bookings.json';a.click();URL.revokeObjectURL(url)}
+
+    /* send to driver: mark assigned */
+    function sendToDriver(id){const bookings = JSON.parse(localStorage.getItem('bookings')||'[]');const idx=bookings.findIndex(b=>b.id===id);if(idx>-1){bookings[idx].assigned=true;localStorage.setItem('bookings',JSON.stringify(bookings));refreshAdminTable();alert('Dikirim ke driver (tercatat)')}}
+
+    /* ---------- Driver features ---------- */
+    function driverLogin(){const code=document.getElementById('driverCode').value; if(!code){alert('Masukkan kode driver');return}const bookings = JSON.parse(localStorage.getItem('bookings')||'[]');const assigned = bookings.filter(b=>b.assigned);const tbody=document.getElementById('driverTable');tbody.innerHTML='';assigned.forEach(b=>{const tr=document.createElement('tr');tr.innerHTML=`<td>${b.nama}</td><td>${b.hp}</td><td>${b.asal} - ${b.tujuan}</td><td>${b.jml} x ${b.tarif} = Rp ${formatNumber(getNumericTotal(b))}</td>`;tbody.appendChild(tr)});document.getElementById('driverContent').style.display='block'}
+    function getNumericTotal(b){const match = (b.tarif||'').match(/Rp\s([0-9,]+)\s*x\s*(\d+)/);if(match){const price=Number(match[1].replace(/,/g,''));const qty=Number(match[2]);return price*qty}return 0}
+
+    /* ---------- Helpers & navigation ---------- */
+    function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});}
+    function togglePanel(id){const el=document.getElementById(id);el.classList.toggle('active');}
+    function goHome(){showStep(1);document.getElementById('booking').scrollIntoView({behavior:'smooth'})}
+    function viewAdmin(){togglePanel('admin');document.getElementById('admin').scrollIntoView({behavior:'smooth'})}
+
+    // promo controls
+    let promoIndex=0;const promoTrack=document.getElementById('promoTrack');const promoItems=document.querySelectorAll('.promo-item');function promoNext(){promoIndex=(promoIndex+1)%promoItems.length;promoTrack.style.transform=`translateX(-${promoIndex*100}%)`}function promoPrev(){promoIndex=(promoIndex-1+promoItems.length)%promoItems.length;promoTrack.style.transform=`translateX(-${promoIndex*100}%)`}setInterval(promoNext,6000);
+
+    // init
+    showStep(1);
+    renderSeats();
+    refreshAdminTable();
+  </script></body>
+</html>
